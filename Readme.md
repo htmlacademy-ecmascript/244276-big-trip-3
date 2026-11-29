@@ -1,7 +1,7 @@
 # Проект «Большое путешествие»
 
 * Студент: [Максим Жердев](https://up.htmlacademy.ru/ecmascript-individual/3/user/244276).
-* Наставник: `Неизвестно`.
+* Наставник: [Евгения Подопригора](https://htmlacademy.ru/profile/id2387199).
 
 ---
 
